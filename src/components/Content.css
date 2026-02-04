@@ -1,0 +1,79 @@
+.fb-container {
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.fb-header {
+  background-color: #1877f2;
+  padding: 15px 20px;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.fb-feed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.fb-post {
+  background-color: white;
+  width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  margin-bottom: 25px;
+}
+
+.fb-post-header {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  gap: 10px;
+}
+
+.avatar {
+  height: 40px;
+  width: 40px;
+  background-color: #ccc;
+  border-radius: 50%;
+}
+
+.fb-post-header h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.fb-post-header span {
+  font-size: 12px;
+  color: gray;
+}
+
+.fb-post img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.fb-actions {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.fb-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.fb-actions button:hover {
+  background-color: #f0f2f5;
+}

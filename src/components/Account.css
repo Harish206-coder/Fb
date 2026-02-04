@@ -1,0 +1,64 @@
+.account {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.form {
+  background: white;
+  width: 300px;
+  margin: auto;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.form input {
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.form button {
+  width: 95%;
+  padding: 8px;
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.profile-card {
+  background: white;
+  width: 300px;
+  margin: 15px auto;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.profile-card img {
+  width: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.actions button {
+  margin: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actions button:first-child {
+  background-color: #42b72a;
+  color: white;
+}
+
+.actions button:last-child {
+  background-color: #e63946;
+  color: white;
+}
